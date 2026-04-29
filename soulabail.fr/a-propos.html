@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Parcours — Yves Soulabail · Docteur en sciences de gestion</title>
+<meta name="description" content="Parcours d'Yves Soulabail : 36 ans à La Revue des Sciences de Gestion, 22 ans à Soulabail Conseil, vice-président de l'Académie des Sciences Commerciales, professeur-chercheur à l'ISTEC, mission Carrefour 2013-2014, conseiller historique France 5." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0B'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='serif' font-size='20' fill='%23C9A961'%3EY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a href="index.html" class="brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav__link">Accueil</a>
+      <a href="a-propos.html" class="nav__link is-active">Parcours</a>
+      <a href="expertise.html" class="nav__link">Expertise</a>
+      <a href="articles.html" class="nav__link">Publications</a>
+      <a href="contact.html" class="nav__cta">Prendre rendez-vous</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section style="padding: 180px 0 80px; border-bottom: 1px solid var(--line);">
+  <div class="col">
+    <div class="about-hero-grid">
+      <div>
+        <span class="eyebrow reveal">Parcours</span>
+        <h1 class="reveal" data-delay="1" style="margin-top:24px; max-width:18ch;">
+          Trente-six années<br/>au service d'une<br/><em style="color:var(--gold); font-style:italic;">discipline</em> mal aimée.
+        </h1>
+        <p class="lede reveal" data-delay="2" style="margin-top:32px; max-width:62ch;">
+          Yves Soulabail est docteur en sciences de gestion. Secrétaire général de rédaction de
+          <em>La Revue des Sciences de Gestion</em> depuis 1990, vice-président de l'Académie des
+          Sciences Commerciales, professeur-chercheur à l'ISTEC Business School Paris, fondateur
+          de la maison d'édition Le Loup Hurlant. Une vie professionnelle entièrement consacrée
+          à un objet trop longtemps déconsidéré par l'université française : <strong>le commerce
+          comme champ scientifique à part entière</strong>.
+        </p>
+      </div>
+      <div class="reveal" data-delay="2">
+        <div class="portrait-card portrait-card--sm">
+          <span class="portrait-card__sig">— Y · S</span>
+          <img class="portrait-card__img" src="assets/portrait-yves.jpg" alt="Portrait d'Yves Soulabail" width="928" height="1152" />
+          <span class="portrait-card__frame"></span>
+          <div class="portrait-card__overlay">
+            <div class="portrait-card__name">Yves Soulabail</div>
+            <div class="portrait-card__title">Docteur · Professeur-chercheur</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about-hero-grid { display:grid; grid-template-columns: 1.4fr 0.7fr; gap:80px; align-items:start; }
+  @media (max-width: 880px) { .about-hero-grid { grid-template-columns: 1fr; gap: 48px; } }
+  .portrait-card--sm { max-width: 320px; }
+  .timeline {
+    position: relative;
+    padding-left: 0;
+    margin: 0;
+    list-style: none;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 125px;
+    top: 14px; bottom: 14px;
+    width: 1px;
+    background: linear-gradient(180deg, rgba(201,169,97,0.6), rgba(201,169,97,0.15) 50%, transparent);
+  }
+  @media (max-width: 720px) { .timeline::before { left: 84px; } }
+  .timeline__item {
+    display: grid;
+    grid-template-columns: 110px 32px 1fr;
+    gap: 0;
+    padding: 22px 0;
+    align-items: start;
+  }
+  @media (max-width: 720px) { .timeline__item { grid-template-columns: 70px 28px 1fr; } }
+  .timeline__year {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    color: var(--gold);
+    font-weight: 400;
+    padding-top: 2px;
+  }
+  .timeline__dot {
+    position: relative;
+    width: 32px;
+    height: 32px;
+    display: flex; align-items: flex-start; justify-content: center;
+    padding-top: 6px;
+  }
+  .timeline__dot::after {
+    content:'';
+    width: 11px; height: 11px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 0 4px var(--bg), 0 0 12px rgba(201,169,97,0.4);
+    position: relative;
+    z-index: 2;
+  }
+  .timeline__body { padding-left: 4px; }
+  .timeline__role {
+    font-family: var(--serif);
+    font-size: 1.18rem;
+    color: var(--ink);
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  .timeline__org {
+    font-size: 0.86rem;
+    letter-spacing: 0.04em;
+    color: var(--ink-mute);
+    margin-bottom: 10px;
+  }
+  .timeline__desc {
+    color: var(--ink-soft);
+    font-size: 0.96rem;
+    line-height: 1.7;
+    max-width: 64ch;
+  }
+  .formation-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+  }
+  .formation-cell {
+    background: var(--bg);
+    padding: 32px;
+  }
+  .formation-cell__year { font-family: var(--serif); font-size: 0.92rem; color: var(--gold); margin-bottom: 8px; }
+  .formation-cell__deg { font-family: var(--serif); font-size: 1.18rem; color: var(--ink); margin-bottom: 6px; line-height: 1.3; }
+  .formation-cell__inst { font-size: 0.84rem; color: var(--ink-mute); }
+  @media (max-width:720px) { .formation-grid { grid-template-columns: 1fr; } }
+</style>
+
+<!-- INTRO COPY -->
+<section class="section">
+  <div class="col-narrow">
+    <span class="eyebrow reveal">Une vocation</span>
+    <h2 class="reveal" data-delay="1" style="margin-top:24px;">
+      Du <em style="color:var(--gold); font-style:italic;">terrain</em> à l'académie,<br/>
+      sans jamais quitter le commerce.
+    </h2>
+    <p class="lede reveal" data-delay="2" style="margin-top:24px;">
+      Yves Soulabail commence sa vie professionnelle en 1990 à <em>La Revue des Sciences de Gestion</em> —
+      où il est encore en poste aujourd'hui. Trente-six années plus tard, son objet d'étude n'a pas
+      changé : <strong>les hommes, les enseignes et les concepts qui font le commerce français</strong>.
+    </p>
+    <p class="lede reveal" data-delay="3" style="margin-top:18px;">
+      Mais l'angle s'est démultiplié. Au journalisme de gestion se sont ajoutés le conseil aux
+      dirigeants (Soulabail Conseil, 2004), l'édition indépendante (Le Loup Hurlant, 2009), la
+      mise en relation de Pdg du retail (2015), la mission interne au sein de Carrefour aux
+      côtés de Georges Plassat (2013-2014), le conseil scientifique d'un documentaire France 5
+      (2015), la vice-présidence de l'Académie des Sciences Commerciales (2018), la chaire de
+      recherche à l'ISTEC (2019). Une seule vocation, neuf scènes.
+    </p>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section" style="background: var(--bg-elev); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="col">
+    <div class="sechead">
+      <div>
+        <span class="eyebrow reveal">Chronologie</span>
+        <h2 class="sechead__title reveal" data-delay="1">Trente-six ans<br/>en quinze jalons.</h2>
+      </div>
+      <p class="lede reveal" data-delay="2">
+        Une trajectoire continue, sans rupture professionnelle, structurée autour d'un même
+        objet de réflexion — le commerce français — et de plusieurs fonctions assumées en parallèle.
+      </p>
+    </div>
+
+    <ol class="timeline reveal" style="margin-top:48px;">
+      <li class="timeline__item">
+        <div class="timeline__year">1990</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Entrée à La Revue des Sciences de Gestion</div>
+          <div class="timeline__org">Secrétaire général de rédaction · en poste depuis 36 ans</div>
+          <p class="timeline__desc">
+            Premiers dossiers, premiers comités de lecture. Une trajectoire qui durera plus d'un
+            tiers de siècle. La RSG sera classée FNEGE 4 en 2022.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">1995</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Création et direction de laRSG.fr</div>
+          <div class="timeline__org">Site web de la revue · 30 ans d'animation continue</div>
+          <p class="timeline__desc">
+            Pionnier du web académique francophone — laRSG.fr complète l'édition papier et
+            installe la revue dans la durée numérique.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">1999</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Links Consultants</div>
+          <div class="timeline__org">Consultant — 1999 / 2003</div>
+          <p class="timeline__desc">
+            Premier engagement structuré dans le conseil aux entreprises commerciales.
+            Une expérience qui prépare, quelques années plus tard, la fondation de Soulabail Conseil.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2004</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Fondation de Soulabail Conseil</div>
+          <div class="timeline__org">Cabinet d'expertise commerciale · depuis 22 ans</div>
+          <p class="timeline__desc">
+            Cabinet indépendant — merchandising, prix, achat, rentabilité, agencement.
+            Travail auprès des fédérations professionnelles et des commerçants indépendants,
+            en France et à l'étranger.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2009</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Création de Le Loup Hurlant Éditions</div>
+          <div class="timeline__org">Maison d'édition indépendante · depuis 17 ans</div>
+          <p class="timeline__desc">
+            Ligne éditoriale resserrée sur l'histoire du commerce et le développement commercial.
+            Premier titre : <em>Carrefour — Un combat pour la liberté</em>.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2013</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Mission Carrefour — auprès de Georges Plassat, Pdg</div>
+          <div class="timeline__org">2013-2014 · « Les Politiques » · 360 000 salariés</div>
+          <p class="timeline__desc">
+            Rédaction du document interne fondateur du Groupe Carrefour, remis aux 360 000
+            collaborateurs à travers le monde. Travail mené avec un administrateur du Groupe
+            et le secrétaire général.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2015</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Conseiller historique — documentaire France 5</div>
+          <div class="timeline__org">L'hyper duel · Carrefour vs E.Leclerc</div>
+          <p class="timeline__desc">
+            Conseil scientifique sur le documentaire diffusé en 2015 — sélection d'archives,
+            validation des récits, mise en relation des témoins. Une prolongation directe
+            de l'enquête menée pour le livre.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2015</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Mission Casino Polynésie — Sun Pacific Investment</div>
+          <div class="timeline__org">2015-2016 · 1 hyper, 2 supers, 40 franchisés</div>
+          <p class="timeline__desc">
+            Mise en relation de dirigeants pour Franck Falletta, Pdg de Sun Pacific Investment,
+            master franchisé Casino sur le territoire polynésien.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2015</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Mise en relation de dirigeants du retail</div>
+          <div class="timeline__org">Activité directe auprès des CEO · depuis 10 ans</div>
+          <p class="timeline__desc">
+            Travail d'introduction, d'éclairage et d'accompagnement au profit des dirigeants
+            du commerce français : Plassat, Leclerc, Schelcher, Martinez, Bario, Bellaïche,
+            Duval, Dayan.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2018</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Vice-président de l'Académie des Sciences Commerciales</div>
+          <div class="timeline__org">Institution fondée en 1957 · membre du comité directeur depuis 2020</div>
+          <p class="timeline__desc">
+            Co-pilotage de la programmation scientifique. Contribution active au
+            <em>Dictionnaire commercial</em>, qui défend l'usage du français dans la
+            terminologie du commerce.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2019</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Professeur-chercheur — ISTEC Business School Paris</div>
+          <div class="timeline__org">3 axes de recherche · 7 ans d'enseignement</div>
+          <p class="timeline__desc">
+            Histoire des entreprises commerciales, évolution des concepts, modèles économiques
+            du secteur marchand. Encadrement de mémoires et études sectorielles avec les étudiants.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2022</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Classement FNEGE 4 — La Revue des Sciences de Gestion</div>
+          <div class="timeline__org">Reconnaissance nationale du travail éditorial</div>
+          <p class="timeline__desc">
+            Aboutissement institutionnel d'un travail commencé en 1990 : la RSG est confirmée
+            comme l'une des grandes revues francophones de gestion.
+          </p>
+        </div>
+      </li>
+
+      <li class="timeline__item">
+        <div class="timeline__year">2024</div>
+        <div class="timeline__dot"></div>
+        <div class="timeline__body">
+          <div class="timeline__role">Prix d'argent du meilleur article — Colloque ETHI</div>
+          <div class="timeline__org">Avec Jérôme Baray et Gérard Cliquet · remis par Jacques Croyset (FCD France)</div>
+          <p class="timeline__desc">
+            Article : <em>Communicate the digital transformation strategy: a multi-source
+            semiotic analysis</em>. Une lecture sémiotique des discours de transformation
+            digitale dans le retail français.
+          </p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- FORMATION -->
+<section class="section">
+  <div class="col">
+    <div class="sechead">
+      <div>
+        <span class="eyebrow reveal">Formation</span>
+        <h2 class="sechead__title reveal" data-delay="1">Une formation<br/>par l'<em style="color:var(--gold); font-style:italic;">écriture</em>.</h2>
+      </div>
+      <p class="lede reveal" data-delay="2">
+        Diplômes universitaires, doctorat en sciences de gestion, et — surtout — trente-six
+        années de fréquentation continue des manuscrits de la Revue des Sciences de Gestion.
+        Une école par l'écriture savante, doublée d'une école par le terrain.
+      </p>
+    </div>
+
+    <div class="formation-grid reveal" style="margin-top:48px;">
+      <div class="formation-cell">
+        <div class="formation-cell__year">Doctorat</div>
+        <div class="formation-cell__deg">Docteur en sciences de gestion</div>
+        <div class="formation-cell__inst">Université française · soutenance sur les concepts commerciaux</div>
+      </div>
+      <div class="formation-cell">
+        <div class="formation-cell__year">DEA</div>
+        <div class="formation-cell__deg">Diplôme d'Études Approfondies — Sciences de gestion</div>
+        <div class="formation-cell__inst">Préparation au doctorat — méthodologie de recherche</div>
+      </div>
+      <div class="formation-cell">
+        <div class="formation-cell__year">Maîtrise</div>
+        <div class="formation-cell__deg">Maîtrise de gestion</div>
+        <div class="formation-cell__inst">Cycle universitaire complet en sciences de gestion</div>
+      </div>
+      <div class="formation-cell">
+        <div class="formation-cell__year">Continue</div>
+        <div class="formation-cell__deg">Formation par l'éditorial — RSG, 1990 →</div>
+        <div class="formation-cell__inst">36 années de comités de lecture, dossiers thématiques, comités scientifiques</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALEURS -->
+<section class="section" style="background: var(--bg-elev); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="col-narrow">
+    <span class="eyebrow reveal">Convictions</span>
+    <h2 class="reveal" data-delay="1" style="margin-top:24px;">
+      Le commerce mérite la <em style="color:var(--gold); font-style:italic;">rigueur</em><br/>de l'université,<br/>la <em style="color:var(--gold); font-style:italic;">lisibilité</em> de la presse.
+    </h2>
+    <p class="lede reveal" data-delay="2" style="margin-top:24px;">
+      <strong>D'abord, voir.</strong> Aller dans les magasins, parler aux vendeurs, lire les bilans
+      — un texte sur le commerce ne vaut que s'il a d'abord été du terrain. Trente-cinq ans à
+      enquêter sur les enseignes, les fondateurs, les gestes du métier.
+    </p>
+    <p class="lede reveal" data-delay="3" style="margin-top:18px;">
+      <strong>Ensuite, écrire dans une langue qui se lit.</strong> L'académisme est un confort
+      d'auteur ; la lisibilité, un service rendu au lecteur. Chaque dossier de la RSG, chaque
+      ouvrage du Loup Hurlant, chaque rapport de mission est passé à ce filtre : un cadre dirigeant
+      doit pouvoir le lire le soir, sans dictionnaire et sans renoncement.
+    </p>
+    <p class="lede reveal" data-delay="4" style="margin-top:18px;">
+      <strong>Enfin, défendre la langue.</strong> L'engagement à l'Académie des Sciences Commerciales
+      autour du <em>Dictionnaire commercial</em> n'est pas un caprice : il défend l'idée qu'une
+      profession qui ne sait plus nommer ses gestes en français finit par les déléguer à d'autres.
+    </p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="col cta-band__inner">
+    <div class="cta-band__text">
+      <span class="eyebrow">Suite logique</span>
+      <h2 style="margin:16px 0;">Voir l'expertise<br/>en détail.</h2>
+      <p class="lede">Neuf domaines d'intervention couvrant la recherche, l'enseignement, l'édition, le conseil et la coproduction documentaire.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a href="expertise.html" class="btn" data-magnetic>Découvrir l'expertise <span class="arrow">→</span></a>
+      <a href="contact.html" class="btn btn--ghost">Prendre rendez-vous</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="col">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="brand footer__brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+        <p class="footer__tag">Docteur en sciences de gestion. Professeur-chercheur à l'ISTEC Business School Paris. Secrétaire général de rédaction de La Revue des Sciences de Gestion.</p>
+        <p style="font-size:0.86rem; color:var(--ink-soft);">ISTEC — 128 quai de Jemmapes<br/>75010 Paris — France</p>
+      </div>
+      <div class="footer__col"><div class="footer__col-title">Navigation</div><ul><li><a href="a-propos.html">Parcours</a></li><li><a href="expertise.html">Expertise</a></li><li><a href="articles.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Activités</div><ul><li><a href="expertise.html#rsg">La Revue des Sciences de Gestion</a></li><li><a href="expertise.html#asc">Académie des Sciences Commerciales</a></li><li><a href="expertise.html#istec">ISTEC Paris</a></li><li><a href="expertise.html#editeur">Le Loup Hurlant Éditions</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Contact direct</div><ul><li><a href="mailto:soulabail@orange.fr">soulabail@orange.fr</a></li><li><a href="tel:+33614251229">+33 6 14 25 12 29</a></li><li><a href="contact.html">Demande d'intervention</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© <span data-year>2026</span> Yves Soulabail · Tous droits réservés</span><div class="footer__socials"><a href="https://fr.linkedin.com/in/yvessoulabail" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8.5 18H6V10h2.5v8zM7.25 8.5C6.42 8.5 5.75 7.83 5.75 7s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM18 18h-2.5v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2V18H9V10h2.5v1.25c.69-.69 1.66-1.25 2.75-1.25 2.07 0 3.75 1.68 3.75 3.75V18z"/></svg></a></div></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

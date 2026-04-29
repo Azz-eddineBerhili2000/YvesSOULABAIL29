@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Publications — Yves Soulabail · Ouvrages, articles RSG, documentaires</title>
+<meta name="description" content="Publications d'Yves Soulabail : ouvrage 'Carrefour, un combat pour la liberté' (Le Loup Hurlant), articles La Revue des Sciences de Gestion (FNEGE 4), Cahiers de l'Académie des Sciences Commerciales, documentaire France 5 'L'hyper duel'." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0B'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='serif' font-size='20' fill='%23C9A961'%3EY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a href="index.html" class="brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav__link">Accueil</a>
+      <a href="a-propos.html" class="nav__link">Parcours</a>
+      <a href="expertise.html" class="nav__link">Expertise</a>
+      <a href="articles.html" class="nav__link is-active">Publications</a>
+      <a href="contact.html" class="nav__cta">Prendre rendez-vous</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section style="padding: 180px 0 64px; border-bottom: 1px solid var(--line);">
+  <div class="col">
+    <span class="eyebrow reveal">Bibliothèque</span>
+    <h1 class="reveal" data-delay="1" style="margin-top:24px; max-width:18ch;">Publications,<br/>ouvrages &amp; <em style="color:var(--gold); font-style:italic;">documentaires</em>.</h1>
+    <p class="lede reveal" data-delay="2" style="margin-top:28px; max-width:62ch;">
+      Trente-six années d'écriture sur le commerce français. Articles de
+      <em>La Revue des Sciences de Gestion</em>, <em>Cahiers de l'Académie des Sciences
+      Commerciales</em>, <em>Dictionnaire commercial</em>, ouvrages publiés au
+      <em>Loup Hurlant Éditions</em>, conseil scientifique pour France 5.
+    </p>
+  </div>
+</section>
+
+<!-- FEATURED BOOK -->
+<section class="section">
+  <div class="col">
+    <div class="sechead">
+      <div>
+        <span class="eyebrow reveal">Ouvrage de référence</span>
+        <h2 class="sechead__title reveal" data-delay="1">Au catalogue.</h2>
+      </div>
+      <p class="lede reveal" data-delay="2">
+        L'ouvrage qui fonde la maison d'édition Le Loup Hurlant et qui a directement nourri
+        le documentaire France 5 <em>L'hyper duel</em>.
+      </p>
+    </div>
+
+    <a href="articles/carrefour-livre.html" class="featured-book reveal" style="margin-top:48px;">
+      <div class="featured-book__visual">
+        <div class="featured-book__cover">
+          <div class="featured-book__cover-top">Le Loup Hurlant</div>
+          <div class="featured-book__cover-mid">
+            <span class="featured-book__cover-label">YVES SOULABAIL</span>
+            <h3 class="featured-book__cover-title">Carrefour</h3>
+            <div class="featured-book__cover-rule"></div>
+            <p class="featured-book__cover-sub">Un combat pour la liberté</p>
+          </div>
+          <div class="featured-book__cover-bot">éditions</div>
+        </div>
+      </div>
+      <div class="featured-book__copy">
+        <span class="article-card__cat">Ouvrage · Le Loup Hurlant Éditions</span>
+        <h3 class="featured-book__title">Carrefour — Un combat pour la liberté</h3>
+        <p class="featured-book__excerpt">
+          L'histoire complète du groupe, de Sainte-Geneviève-des-Bois à la cotation au CAC 40.
+          Un récit de référence, fondé sur des archives inédites et des entretiens avec
+          Édouard Leclerc, Georges Plassat et leurs interlocuteurs. Préface signée d'un
+          des fondateurs.
+        </p>
+        <p class="featured-book__excerpt" style="opacity:0.78;">
+          C'est cet ouvrage qui a servi de socle au conseil scientifique apporté à France 5
+          pour la production du documentaire <em>L'hyper duel</em>, diffusé en 2015.
+        </p>
+        <span class="activity__more" style="margin-top:24px;">Lire la fiche complète <span class="arrow">→</span></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<style>
+  .featured-book {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 64px;
+    align-items: center;
+    padding: 48px;
+    background: var(--bg-elev);
+    border: 1px solid var(--line);
+    transition: all .3s var(--easing);
+  }
+  .featured-book:hover { border-color: rgba(201,169,97,0.4); }
+  @media (max-width:880px) { .featured-book { grid-template-columns: 1fr; gap:32px; padding:28px; } }
+  .featured-book__visual { display:flex; justify-content:center; }
+  .featured-book__cover {
+    width: 280px; height: 400px;
+    background: linear-gradient(135deg, #1a1a1c 0%, #0d0d0e 100%);
+    border: 1px solid rgba(201,169,97,0.3);
+    box-shadow: 0 24px 60px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.04);
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    position: relative;
+    transition: all .35s var(--easing);
+  }
+  .featured-book:hover .featured-book__cover { transform: translateY(-4px); box-shadow: 0 32px 80px rgba(0,0,0,0.6), inset 0 1px 0 rgba(201,169,97,0.08); }
+  .featured-book__cover::before {
+    content:''; position:absolute; left:8px; top:8px; right:8px; bottom:8px;
+    border:1px solid rgba(201,169,97,0.18);
+    pointer-events:none;
+  }
+  .featured-book__cover-top, .featured-book__cover-bot {
+    font-family: var(--serif);
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-style: italic;
+    font-weight: 300;
+  }
+  .featured-book__cover-label {
+    font-size: 0.74rem;
+    letter-spacing: 0.22em;
+    color: var(--ink-mute);
+    margin-bottom: 18px;
+    display: block;
+  }
+  .featured-book__cover-title {
+    font-family: var(--serif);
+    font-size: 2.4rem;
+    color: var(--ink);
+    line-height: 1;
+    font-weight: 400;
+    margin-bottom: 14px;
+  }
+  .featured-book__cover-rule {
+    width: 40px; height: 1px;
+    background: var(--gold);
+    margin: 0 auto 14px;
+  }
+  .featured-book__cover-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 0.94rem;
+    color: var(--ink-soft);
+    line-height: 1.4;
+  }
+  .featured-book__title {
+    font-family: var(--serif);
+    font-size: clamp(1.6rem, 2.8vw, 2.2rem);
+    line-height: 1.2;
+    color: var(--ink);
+    margin: 18px 0 18px;
+    font-weight: 400;
+  }
+  .featured-book__excerpt { color: var(--ink-soft); font-size: 1rem; line-height: 1.75; margin-bottom: 14px; }
+</style>
+
+<!-- LIBRARY -->
+<section class="section--tight" style="background: var(--bg-elev); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="col">
+    <div class="sechead">
+      <div>
+        <span class="eyebrow reveal">Bibliothèque</span>
+        <h2 class="sechead__title reveal" data-delay="1">Articles, dossiers,<br/>tribunes &amp; documentaires.</h2>
+      </div>
+      <p class="lede reveal" data-delay="2">
+        Filtrer par support, support de publication ou thématique. La sélection ci-dessous
+        est représentative des trois piliers : <strong>RSG</strong>, <strong>Académie A.S.C.</strong>,
+        <strong>Le Loup Hurlant</strong>.
+      </p>
+    </div>
+
+    <div class="search reveal" style="margin-top:36px;">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/>
+      </svg>
+      <input type="search" data-search placeholder="Rechercher un article, un thème, une enseigne…" />
+    </div>
+
+    <div class="filters reveal" data-filters>
+      <button class="filter is-active" data-cat="all">Toutes les publications</button>
+      <button class="filter" data-cat="ouvrage">Ouvrages</button>
+      <button class="filter" data-cat="rsg">La Revue des Sciences de Gestion</button>
+      <button class="filter" data-cat="asc">Académie des Sciences Commerciales</button>
+      <button class="filter" data-cat="documentaire">Documentaires</button>
+      <button class="filter" data-cat="recherche">Recherche académique</button>
+    </div>
+
+    <div class="articles-grid">
+
+      <a href="articles/carrefour-livre.html" class="article-card reveal" data-article data-category="ouvrage">
+        <span class="article-card__cat">Ouvrage · Le Loup Hurlant</span>
+        <h3 class="article-card__title">Carrefour — Un combat pour la liberté</h3>
+        <p class="article-card__excerpt">
+          L'enquête de référence sur le groupe Carrefour. De Sainte-Geneviève-des-Bois à la
+          cotation au CAC 40 — archives, entretiens, photographies inédites.
+        </p>
+        <div class="article-card__meta"><span>Le Loup Hurlant Éditions</span><span>Livre</span></div>
+      </a>
+
+      <a href="articles/digital-transformation.html" class="article-card reveal" data-delay="1" data-article data-category="recherche">
+        <span class="article-card__cat">Article scientifique · Prix d'argent ETHI</span>
+        <h3 class="article-card__title">Communicate the digital transformation strategy: a multi-source semiotic analysis</h3>
+        <p class="article-card__excerpt">
+          Article co-signé avec Jérôme Baray et Gérard Cliquet. Prix d'argent du meilleur article
+          au colloque ETHI, remis par Jacques Croyset (FCD France). Une lecture sémiotique des
+          discours de transformation digitale du retail.
+        </p>
+        <div class="article-card__meta"><span>Colloque ETHI · 2024</span><span>Académique</span></div>
+      </a>
+
+      <a href="articles/hyper-duel.html" class="article-card reveal" data-delay="2" data-article data-category="documentaire">
+        <span class="article-card__cat">Documentaire · France 5</span>
+        <h3 class="article-card__title">L'hyper duel — la guerre Carrefour vs E.Leclerc</h3>
+        <p class="article-card__excerpt">
+          Conseiller historique du documentaire France 5. Comment deux modèles français de
+          grande distribution se sont affrontés pendant un demi-siècle pour définir, l'un comme
+          l'autre, ce que veut dire <em>servir le client</em>.
+        </p>
+        <div class="article-card__meta"><span>France 5 · 2015</span><span>Documentaire</span></div>
+      </a>
+
+      <a href="articles/carrefour-livre.html" class="article-card reveal" data-article data-category="rsg">
+        <span class="article-card__cat">RSG · Dossier</span>
+        <h3 class="article-card__title">Trente-six ans de comités de lecture — la RSG comme laboratoire</h3>
+        <p class="article-card__excerpt">
+          Retour sur trois décennies de coordination éditoriale à La Revue des Sciences de Gestion :
+          comment se fabrique une revue francophone classée FNEGE 4 — soumissions, comités, dossiers
+          thématiques, articulation print/web depuis 1995.
+        </p>
+        <div class="article-card__meta"><span>RSG · laRSG.fr</span><span>Édito</span></div>
+      </a>
+
+      <a href="articles/digital-transformation.html" class="article-card reveal" data-delay="1" data-article data-category="asc">
+        <span class="article-card__cat">Académie A.S.C. · Cahiers</span>
+        <h3 class="article-card__title">Le Dictionnaire commercial — pour une langue du commerce</h3>
+        <p class="article-card__excerpt">
+          Présentation du chantier collectif piloté à l'Académie des Sciences Commerciales :
+          inventorier, définir et défendre les termes du commerce français face au glissement
+          anglo-saxon de la profession.
+        </p>
+        <div class="article-card__meta"><span>Cahiers ASC · 2024</span><span>Co-direction</span></div>
+      </a>
+
+      <a href="articles/hyper-duel.html" class="article-card reveal" data-delay="2" data-article data-category="rsg">
+        <span class="article-card__cat">RSG · Étude de cas</span>
+        <h3 class="article-card__title">Carrefour 2013 — anatomie de la rédaction des « Politiques »</h3>
+        <p class="article-card__excerpt">
+          Récit de la mission menée auprès de Georges Plassat, Pdg du groupe Carrefour, pour la
+          rédaction du document interne <em>Les Politiques</em>, remis aux 360 000 salariés —
+          un cas d'école de communication interne à grande échelle.
+        </p>
+        <div class="article-card__meta"><span>RSG · 2014</span><span>Étude de cas</span></div>
+      </a>
+
+      <a href="articles/carrefour-livre.html" class="article-card reveal" data-article data-category="recherche">
+        <span class="article-card__cat">ISTEC · Axe 1</span>
+        <h3 class="article-card__title">Histoire des entreprises de la sphère marchande de grande consommation</h3>
+        <p class="article-card__excerpt">
+          Premier axe du programme de recherche conduit à l'ISTEC : comprendre les mécanismes
+          de constitution des entreprises commerciales françaises — généalogies de maisons,
+          formation des cadres, transmission des savoirs.
+        </p>
+        <div class="article-card__meta"><span>ISTEC · Recherche</span><span>Programme</span></div>
+      </a>
+
+      <a href="articles/digital-transformation.html" class="article-card reveal" data-delay="1" data-article data-category="recherche">
+        <span class="article-card__cat">ISTEC · Axe 2</span>
+        <h3 class="article-card__title">Évolution des concepts commerciaux — de l'épicerie au drive</h3>
+        <p class="article-card__excerpt">
+          Deuxième axe du programme ISTEC : suivre les modifications des formats des enseignes
+          de grande surface et les rationalités successives qui les ont produits, de l'épicerie
+          au drive et à l'omnicanal.
+        </p>
+        <div class="article-card__meta"><span>ISTEC · Recherche</span><span>Programme</span></div>
+      </a>
+
+      <a href="articles/digital-transformation.html" class="article-card reveal" data-delay="2" data-article data-category="recherche">
+        <span class="article-card__cat">ISTEC · Axe 3</span>
+        <h3 class="article-card__title">Modèles économiques du secteur marchand — comptes et arbitrages</h3>
+        <p class="article-card__excerpt">
+          Troisième axe du programme ISTEC : analyser l'évolution de la rentabilité des enseignes
+          — comptes d'exploitation, indicateurs, contrôle des marges — pour mieux comprendre les
+          arbitrages stratégiques contemporains.
+        </p>
+        <div class="article-card__meta"><span>ISTEC · Recherche</span><span>Programme</span></div>
+      </a>
+
+      <a href="articles/hyper-duel.html" class="article-card reveal" data-article data-category="documentaire">
+        <span class="article-card__cat">Le Loup Hurlant · À paraître</span>
+        <h3 class="article-card__title">Édouard Leclerc — l'homme derrière le mouvement</h3>
+        <p class="article-card__excerpt">
+          Ouvrage en préparation. Portrait du fondateur du Mouvement E.Leclerc, à partir
+          d'archives familiales et d'entretiens avec ceux qui l'ont connu — dont
+          Michel-Édouard Leclerc.
+        </p>
+        <div class="article-card__meta"><span>Le Loup Hurlant Éditions</span><span>À paraître</span></div>
+      </a>
+
+      <a href="articles/carrefour-livre.html" class="article-card reveal" data-delay="1" data-article data-category="ouvrage">
+        <span class="article-card__cat">Le Loup Hurlant · À paraître</span>
+        <h3 class="article-card__title">Bernardo Trujillo — l'homme qui a inventé le libre-service moderne</h3>
+        <p class="article-card__excerpt">
+          Ouvrage en préparation. La figure méconnue du conseiller américain qui a formé toute
+          une génération de marchands européens — Carrefour, Auchan, Leclerc — au concept
+          du libre-service à grande échelle.
+        </p>
+        <div class="article-card__meta"><span>Le Loup Hurlant Éditions</span><span>À paraître</span></div>
+      </a>
+
+      <a href="articles/hyper-duel.html" class="article-card reveal" data-delay="2" data-article data-category="asc">
+        <span class="article-card__cat">Académie A.S.C. · Tribune</span>
+        <h3 class="article-card__title">Le commerce mérite la rigueur de l'université</h3>
+        <p class="article-card__excerpt">
+          Texte fondateur d'une ligne défendue depuis 1990 : sortir le commerce de la double
+          condescendance — celle de l'université qui le snobe, celle du <em>marketing</em>
+          qui l'a colonisé. Plaidoyer pour une science commerciale française.
+        </p>
+        <div class="article-card__meta"><span>Académie A.S.C.</span><span>Tribune</span></div>
+      </a>
+
+    </div>
+
+    <div data-empty style="display:none; text-align:center; padding:80px 0; color:var(--ink-mute);">
+      Aucune publication ne correspond à votre recherche.
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="col cta-band__inner">
+    <div class="cta-band__text">
+      <span class="eyebrow">Demande presse</span>
+      <h2 style="margin:16px 0;">Service presse,<br/>épreuves &amp; commande.</h2>
+      <p class="lede">Service presse pour journalistes, épreuves de relecture, commandes en nombre pour entreprises ou écoles — sur dossier individuel.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a href="contact.html" class="btn" data-magnetic>Adresser la demande <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="col">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="brand footer__brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+        <p class="footer__tag">Docteur en sciences de gestion. Professeur-chercheur à l'ISTEC Business School Paris. Secrétaire général de rédaction de La Revue des Sciences de Gestion.</p>
+        <p style="font-size:0.86rem; color:var(--ink-soft);">ISTEC — 128 quai de Jemmapes<br/>75010 Paris — France</p>
+      </div>
+      <div class="footer__col"><div class="footer__col-title">Navigation</div><ul><li><a href="a-propos.html">Parcours</a></li><li><a href="expertise.html">Expertise</a></li><li><a href="articles.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Activités</div><ul><li><a href="expertise.html#rsg">La Revue des Sciences de Gestion</a></li><li><a href="expertise.html#asc">Académie des Sciences Commerciales</a></li><li><a href="expertise.html#istec">ISTEC Paris</a></li><li><a href="expertise.html#editeur">Le Loup Hurlant Éditions</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Contact direct</div><ul><li><a href="mailto:soulabail@orange.fr">soulabail@orange.fr</a></li><li><a href="tel:+33614251229">+33 6 14 25 12 29</a></li><li><a href="contact.html">Demande d'intervention</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© <span data-year>2026</span> Yves Soulabail · Tous droits réservés</span><div class="footer__socials"><a href="https://fr.linkedin.com/in/yvessoulabail" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8.5 18H6V10h2.5v8zM7.25 8.5C6.42 8.5 5.75 7.83 5.75 7s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM18 18h-2.5v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2V18H9V10h2.5v1.25c.69-.69 1.66-1.25 2.75-1.25 2.07 0 3.75 1.68 3.75 3.75V18z"/></svg></a></div></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

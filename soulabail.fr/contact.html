@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — Yves Soulabail</title>
+<meta name="description" content="Prendre rendez-vous avec Yves Soulabail — interview, intervention, formation, conseil ou collaboration éditoriale." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0B'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='serif' font-size='20' fill='%23C9A961'%3EY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a href="index.html" class="brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+    <nav class="nav">
+      <a href="index.html" class="nav__link">Accueil</a>
+      <a href="a-propos.html" class="nav__link">À propos</a>
+      <a href="expertise.html" class="nav__link">Expertise</a>
+      <a href="articles.html" class="nav__link">Publications</a>
+      <a href="contact.html" class="nav__cta">Prendre rendez-vous</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section style="padding: 180px 0 0; ">
+  <div class="col">
+    <div style="display:grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start;" class="contact-grid">
+
+      <!-- LEFT: intro + direct contacts -->
+      <div class="reveal" style="position:sticky; top:120px;">
+        <span class="eyebrow">Contact</span>
+        <h1 style="margin: 24px 0 28px; max-width:14ch;">
+          Une <em style="color:var(--gold); font-style:italic;">conversation</em><br/>plutôt qu'un dossier.
+        </h1>
+        <p class="lede" style="margin-bottom: 40px; max-width: 48ch;">
+          Le moyen le plus rapide de me joindre reste le téléphone. Pour les demandes plus formelles,
+          le formulaire ci-contre permet d'esquisser le sujet et de m'orienter sur le bon format.
+        </p>
+
+        <div style="border-top:1px solid var(--line); padding-top:32px; margin-bottom:32px;">
+          <div class="footer__col-title">Téléphone</div>
+          <p style="font-family:var(--serif); font-size:1.4rem; color:var(--ink); margin-top:8px;">
+            <a href="tel:+33614251229" style="color:var(--ink);">+33 6 14 25 12 29</a>
+          </p>
+          <p style="font-size:0.88rem; color:var(--ink-mute); margin-top:6px;">Du lundi au vendredi, 9h–19h (heure de Paris)</p>
+        </div>
+
+        <div style="border-top:1px solid var(--line); padding-top:32px; margin-bottom:32px;">
+          <div class="footer__col-title">Courriel</div>
+          <p style="font-family:var(--serif); font-size:1.4rem; color:var(--ink); margin-top:8px;">
+            <a href="mailto:soulabail@orange.fr" style="color:var(--ink);">soulabail@orange.fr</a>
+          </p>
+          <p style="font-size:0.88rem; color:var(--ink-mute); margin-top:6px;">Réponse sous 48 heures ouvrées</p>
+        </div>
+
+        <div style="border-top:1px solid var(--line); padding-top:32px;">
+          <div class="footer__col-title">Adresse postale</div>
+          <p style="color:var(--ink-soft); margin-top:8px; line-height:1.7;">
+            Yves Soulabail<br/>
+            128 quai de Jemmapes<br/>
+            75010 Paris — France
+          </p>
+        </div>
+      </div>
+
+      <!-- RIGHT: form -->
+      <div class="reveal" data-delay="1">
+        <div style="background: var(--bg-elev); border: 1px solid var(--line); padding: clamp(28px, 4vw, 48px);">
+          <span class="eyebrow">Formulaire</span>
+          <h2 style="font-size: 1.8rem; margin: 16px 0 8px; font-weight: 400;">Décrivez votre demande.</h2>
+          <p style="color:var(--ink-soft); font-size:0.94rem; margin-bottom:36px;">
+            Tous les champs marqués d'un astérisque sont nécessaires pour une réponse pertinente.
+          </p>
+
+          <form data-contact>
+            <div class="form-grid">
+              <div class="field">
+                <label for="nom">Nom et prénom *</label>
+                <input type="text" id="nom" name="nom" required />
+              </div>
+              <div class="field">
+                <label for="societe">Société ou institution</label>
+                <input type="text" id="societe" name="societe" />
+              </div>
+              <div class="field">
+                <label for="email">Adresse email *</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="field">
+                <label for="telephone">Téléphone</label>
+                <input type="tel" id="telephone" name="telephone" />
+              </div>
+              <div class="field field--full">
+                <label for="sujet">Nature de la demande *</label>
+                <select id="sujet" name="sujet" required>
+                  <option value="">— Précisez le format —</option>
+                  <option value="Interview / Tribune presse">Interview / tribune presse</option>
+                  <option value="Conférence / Intervention">Conférence ou intervention</option>
+                  <option value="Formation entreprise">Formation entreprise / école</option>
+                  <option value="Conseil / Mise en relation dirigeants">Conseil — mise en relation dirigeants</option>
+                  <option value="Projet éditorial">Projet éditorial / livre</option>
+                  <option value="Documentaire / Production">Documentaire / production audiovisuelle</option>
+                  <option value="Site web pour commerce">Site web pour commerce</option>
+                  <option value="Autre">Autre — préciser ci-dessous</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="message">Votre message *</label>
+                <textarea id="message" name="message" rows="6" required placeholder="Précisez le contexte, le calendrier souhaité, les éventuelles contraintes…"></textarea>
+              </div>
+            </div>
+
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:24px; margin-top:36px; padding-top:28px; border-top:1px solid var(--line); flex-wrap:wrap;">
+              <p data-form-note style="font-size:0.82rem; color:var(--ink-mute); max-width:34ch;">
+                Vos informations restent strictement confidentielles et ne sont utilisées que pour répondre à votre demande.
+              </p>
+              <button type="submit" class="btn btn--solid">Envoyer le message <span class="arrow">→</span></button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 880px) {
+    .contact-grid { grid-template-columns: 1fr !important; gap: 48px !important; }
+    .contact-grid > div:first-child { position: static !important; }
+  }
+</style>
+
+<!-- Why work with me -->
+<section class="section">
+  <div class="col">
+    <div class="sechead">
+      <div>
+        <span class="eyebrow reveal">Cadre d'intervention</span>
+        <h2 class="reveal" data-delay="1" style="margin-top:16px;">Comment se passe<br/>une demande.</h2>
+      </div>
+      <p class="lede reveal" data-delay="2">
+        Trois étapes simples, conçues pour respecter le temps de chacun et garantir que la demande est correctement cadrée
+        avant tout engagement formel.
+      </p>
+    </div>
+
+    <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line);" class="process-grid">
+      <div class="reveal" style="background: var(--bg); padding: 40px 32px;">
+        <div style="font-family:var(--serif); font-size:3rem; color:var(--gold); line-height:1; font-weight:300; margin-bottom: 18px;">01</div>
+        <h4 style="margin-bottom:12px;">Premier contact</h4>
+        <p style="color:var(--ink-soft); font-size:0.96rem;">
+          Vous remplissez le formulaire ou appelez directement. Réponse sous 48 heures avec une orientation claire :
+          format adapté, disponibilité, suite à donner.
+        </p>
+      </div>
+      <div class="reveal" data-delay="1" style="background: var(--bg); padding: 40px 32px;">
+        <div style="font-family:var(--serif); font-size:3rem; color:var(--gold); line-height:1; font-weight:300; margin-bottom: 18px;">02</div>
+        <h4 style="margin-bottom:12px;">Conversation préalable</h4>
+        <p style="color:var(--ink-soft); font-size:0.96rem;">
+          Un échange de 30 à 45 minutes — au téléphone ou en visioconférence — pour préciser ensemble le périmètre,
+          le calendrier et la mécanique. Sans engagement.
+        </p>
+      </div>
+      <div class="reveal" data-delay="2" style="background: var(--bg); padding: 40px 32px;">
+        <div style="font-family:var(--serif); font-size:3rem; color:var(--gold); line-height:1; font-weight:300; margin-bottom: 18px;">03</div>
+        <h4 style="margin-bottom:12px;">Cadre formel</h4>
+        <p style="color:var(--ink-soft); font-size:0.96rem;">
+          Pour les missions, devis et lettre d'engagement transmis sous une semaine. Pour les demandes presse,
+          les modalités sont fixées par retour de courriel.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (max-width: 880px) { .process-grid { grid-template-columns: 1fr !important; } }
+</style>
+
+<footer class="footer">
+  <div class="col">
+    <div class="footer__grid">
+      <div><a href="index.html" class="brand footer__brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a><p class="footer__tag">Docteur en sciences de gestion. Professeur-chercheur à l'ISTEC Business School Paris.</p><p style="font-size:0.86rem; color:var(--ink-soft);">128 quai de Jemmapes<br/>75010 Paris — France</p></div>
+      <div class="footer__col"><div class="footer__col-title">Navigation</div><ul><li><a href="a-propos.html">À propos</a></li><li><a href="expertise.html">Expertise</a></li><li><a href="articles.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Activités</div><ul><li><a href="expertise.html#rsg">La Revue des Sciences de Gestion</a></li><li><a href="expertise.html#asc">Académie des Sciences Commerciales</a></li><li><a href="expertise.html#istec">ISTEC Paris</a></li><li><a href="expertise.html#editeur">Le Loup Hurlant Éditions</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Contact direct</div><ul><li><a href="mailto:soulabail@orange.fr">soulabail@orange.fr</a></li><li><a href="tel:+33614251229">+33 6 14 25 12 29</a></li><li><a href="contact.html">Demande d'intervention</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© <span data-year>2026</span> Yves Soulabail · Tous droits réservés</span><div class="footer__socials"><a href="https://fr.linkedin.com/in/yvessoulabail" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8.5 18H6V10h2.5v8zM7.25 8.5C6.42 8.5 5.75 7.83 5.75 7s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM18 18h-2.5v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2V18H9V10h2.5v1.25c.69-.69 1.66-1.25 2.75-1.25 2.07 0 3.75 1.68 3.75 3.75V18z"/></svg></a></div></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Expertise — Yves Soulabail · Recherche, conseil, édition, documentaire</title>
+<meta name="description" content="Neuf domaines d'intervention : RSG, Académie des Sciences Commerciales, ISTEC, conseil aux dirigeants du retail, Soulabail Conseil, Le Loup Hurlant Éditions, documentaire France 5, missions Carrefour & Casino." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;450;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0B'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='serif' font-size='20' fill='%23C9A961'%3EY%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a href="index.html" class="brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html" class="nav__link">Accueil</a>
+      <a href="a-propos.html" class="nav__link">Parcours</a>
+      <a href="expertise.html" class="nav__link is-active">Expertise</a>
+      <a href="articles.html" class="nav__link">Publications</a>
+      <a href="contact.html" class="nav__cta">Prendre rendez-vous</a>
+    </nav>
+    <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section style="padding: 180px 0 80px; border-bottom: 1px solid var(--line);">
+  <div class="col">
+    <span class="eyebrow reveal">Expertise &amp; interventions</span>
+    <h1 class="reveal" data-delay="1" style="margin-top:24px; max-width:18ch;">
+      Neuf <em style="color:var(--gold); font-style:italic;">manières</em><br/>d'exercer le métier.
+    </h1>
+    <p class="lede reveal" data-delay="2" style="margin-top:32px; max-width:62ch;">
+      Recherche académique, vie d'institution, journalisme de gestion, conseil aux dirigeants du retail,
+      mission d'entreprise, édition, documentaire. Un même fil conducteur — penser et transmettre
+      le commerce français — décliné dans neuf formats complémentaires, exercés depuis 1990.
+    </p>
+  </div>
+</section>
+
+<!-- TOC / index intern -->
+<section style="padding:48px 0; border-bottom:1px solid var(--line);">
+  <div class="col">
+    <div class="exp-toc">
+      <a href="#rsg" class="exp-toc__item">01 — La Revue des Sciences de Gestion</a>
+      <a href="#asc" class="exp-toc__item">02 — Académie des Sciences Commerciales</a>
+      <a href="#istec" class="exp-toc__item">03 — Professeur-chercheur ISTEC</a>
+      <a href="#conseil" class="exp-toc__item">04 — Mise en relation de dirigeants</a>
+      <a href="#expert" class="exp-toc__item">05 — Soulabail Conseil</a>
+      <a href="#editeur" class="exp-toc__item">06 — Le Loup Hurlant Éditions</a>
+      <a href="#documentaire" class="exp-toc__item">07 — Documentaire <em>L'hyper duel</em></a>
+      <a href="#carrefour-mission" class="exp-toc__item">08 — Mission Carrefour</a>
+      <a href="#casino-mission" class="exp-toc__item">09 — Mission Casino Polynésie</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .exp-toc {
+    display:grid; grid-template-columns: repeat(3, 1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line);
+  }
+  .exp-toc__item {
+    background: var(--bg);
+    padding: 22px 24px;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+    transition: all .25s var(--easing);
+    display: block;
+    letter-spacing: 0.01em;
+  }
+  .exp-toc__item:hover { background: var(--bg-card); color: var(--gold); }
+  @media (max-width: 880px) {
+    .exp-toc { grid-template-columns: 1fr !important; }
+  }
+  .exp-block {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 80px;
+    padding: 100px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+    scroll-margin-top: 100px;
+  }
+  @media (max-width: 880px) {
+    .exp-block { grid-template-columns: 1fr; gap: 36px; padding: 64px 0; }
+  }
+  .exp-block__num {
+    font-family: var(--serif);
+    font-size: 4rem;
+    color: var(--gold);
+    line-height: 1;
+    font-weight: 300;
+    margin-bottom: 16px;
+  }
+  .exp-block__kicker {
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .exp-block__since {
+    margin-top: 24px;
+    font-family: var(--serif);
+    font-size: 0.92rem;
+    font-style: italic;
+    color: var(--ink-soft);
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  .exp-block__title {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 24px;
+  }
+  .exp-block__body { color: var(--ink-soft); font-size: 1.02rem; line-height: 1.8; }
+  .exp-block__body p { margin-bottom: 1em; }
+  .exp-block__body strong { color: var(--ink); }
+  .exp-block__body em { color: var(--gold); font-style: italic; }
+  .exp-deliverables {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    margin-top: 32px;
+  }
+  .exp-deliverables__item {
+    background: var(--bg);
+    padding: 20px 22px;
+    font-size: 0.88rem;
+    line-height: 1.6;
+  }
+  .exp-deliverables__item strong { display:block; color: var(--gold); font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 8px; font-weight: 500; }
+  @media (max-width: 540px) { .exp-deliverables { grid-template-columns: 1fr; } }
+  .exp-quote {
+    margin-top: 28px;
+    padding: 24px 28px;
+    border-left: 2px solid var(--gold);
+    background: rgba(201,169,97,0.04);
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .exp-quote cite {
+    display: block;
+    margin-top: 12px;
+    font-family: var(--sans);
+    font-style: normal;
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+</style>
+
+<!-- BLOCKS -->
+<section class="col">
+
+  <!-- 01 RSG -->
+  <div class="exp-block reveal" id="rsg">
+    <div>
+      <div class="exp-block__num">01</div>
+      <span class="exp-block__kicker">Édition académique</span>
+      <div class="exp-block__since">Depuis 1990 — 36 ans en poste</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Secrétaire général de rédaction — La Revue des Sciences de Gestion.</h2>
+      <div class="exp-block__body">
+        <p>
+          La <strong>Revue des Sciences de Gestion</strong> est la première revue francophone de
+          management. Classée <strong>FNEGE 4</strong> en 2022, elle présente l'actualité de la
+          recherche francophone en sciences de gestion auprès des entreprises, des administrations
+          et des universités.
+        </p>
+        <p>
+          Yves Soulabail y exerce les fonctions de <strong>secrétaire général de rédaction</strong>
+          depuis 1990, soit trente-six années consécutives au pilotage éditorial. À ce titre il
+          coordonne les comités de lecture, suit les soumissions, et garantit la cohérence des
+          numéros thématiques avec la ligne scientifique de la revue.
+        </p>
+        <p>
+          Depuis 1995 il dirige également <em>laRSG.fr</em>, le site Internet de la revue —
+          c'est-à-dire trente ans de travail continu sur l'<strong>articulation print/web</strong>
+          d'une publication académique exigeante.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Format</strong>Comités de lecture, numéros thématiques, dossiers de fond</div>
+        <div class="exp-deliverables__item"><strong>Diffusion</strong>RSG papier, laRSG.fr, presse spécialisée</div>
+        <div class="exp-deliverables__item"><strong>Reconnaissance</strong>Classement FNEGE 4 (2022)</div>
+        <div class="exp-deliverables__item"><strong>Soumissions</strong>Sur dépôt — informations sur larsg.fr</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 02 ASC -->
+  <div class="exp-block reveal" id="asc">
+    <div>
+      <div class="exp-block__num">02</div>
+      <span class="exp-block__kicker">Institution scientifique</span>
+      <div class="exp-block__since">Vice-président depuis 2018</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Vice-président — Académie des Sciences Commerciales.</h2>
+      <div class="exp-block__body">
+        <p>
+          Fondée en <strong>1957</strong>, l'<strong>Académie des Sciences Commerciales</strong> a
+          pour mission l'analyse et la prospective éclairant les grands enjeux du commerce et du
+          marketing. Elle réunit chercheurs, dirigeants d'entreprises et hauts fonctionnaires autour
+          d'un même objet : faire reconnaître le commerce comme un champ scientifique à part entière.
+        </p>
+        <p>
+          Vice-président depuis <strong>2018</strong>, membre du <strong>comité directeur depuis 2020</strong>,
+          Yves Soulabail co-pilote la programmation scientifique de l'Académie. Il participe
+          activement à la rédaction et à la mise à jour du <em>Dictionnaire commercial</em> —
+          ouvrage de référence qui défend l'usage du français dans la terminologie commerciale.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Pilotage</strong>Programmation scientifique, comité directeur</div>
+        <div class="exp-deliverables__item"><strong>Édition</strong>Dictionnaire commercial, Cahiers de l'Académie</div>
+        <div class="exp-deliverables__item"><strong>Représentation</strong>Auditions, partenariats institutionnels, colloques</div>
+        <div class="exp-deliverables__item"><strong>Adhésion</strong>Sur cooptation — informations sur demande</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03 ISTEC -->
+  <div class="exp-block reveal" id="istec">
+    <div>
+      <div class="exp-block__num">03</div>
+      <span class="exp-block__kicker">Recherche &amp; enseignement</span>
+      <div class="exp-block__since">Depuis 2019 — 7 ans</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Professeur-chercheur, formateur, tuteur — ISTEC Business School Paris.</h2>
+      <div class="exp-block__body">
+        <p>
+          À l'<strong>ISTEC Paris</strong>, Yves Soulabail conduit ses travaux de recherche autour
+          de <strong>trois axes complémentaires</strong>, tous tournés vers la sphère marchande de
+          grande consommation en France :
+        </p>
+        <p>
+          <em>Axe 1 — Histoire des entreprises du secteur commercial</em> : comprendre les mécanismes
+          de constitution des entreprises de la grande consommation, les généalogies de maisons,
+          la formation des cadres et la transmission des savoirs commerciaux.
+        </p>
+        <p>
+          <em>Axe 2 — Évolution des concepts commerciaux</em> : suivre les modifications des formats
+          des enseignes de grande surface — de l'épicerie au drive, du supermarché à l'omnicanal — et
+          les rationalités successives qui les ont produits.
+        </p>
+        <p>
+          <em>Axe 3 — Modèles économiques du secteur marchand</em> : analyser l'évolution de la
+          rentabilité des enseignes — comptes d'exploitation, indicateurs de gestion, contrôle des
+          marges — pour mieux comprendre les arbitrages stratégiques contemporains.
+        </p>
+        <p>
+          En enseignement, ses cours portent sur l'<strong>histoire du commerce, des marques et de
+          la distribution</strong>, ainsi que sur les études sectorielles et le terrain. Il encadre
+          mémoires de master et projets de recherche.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Recherche</strong>3 axes, laboratoire ISTEC, publications académiques</div>
+        <div class="exp-deliverables__item"><strong>Cours</strong>Master — histoire du commerce, marques, distribution</div>
+        <div class="exp-deliverables__item"><strong>Encadrement</strong>Mémoires, projets terrain, jurys</div>
+        <div class="exp-deliverables__item"><strong>ORCID</strong>Compte chercheur public — voir lien sur l'accueil</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 Conseil -->
+  <div class="exp-block reveal" id="conseil">
+    <div>
+      <div class="exp-block__num">04</div>
+      <span class="exp-block__kicker">Conseil aux dirigeants</span>
+      <div class="exp-block__since">Depuis juillet 2015 — 10 ans</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Mise en relation de dirigeants — CEO du retail.</h2>
+      <div class="exp-block__body">
+        <p>
+          Un format qu'on chercherait en vain dans les agences classiques : <strong>l'approche directe
+          des dirigeants pour aider au développement d'activités dans la grande distribution</strong>.
+          Pas de plateforme, pas de commission. Un travail d'introduction patient, fondé sur
+          trente-cinq années de réseau dans le commerce français.
+        </p>
+        <p>
+          Pour les CEO, fondateurs ou directeurs commerciaux qui souhaitent un éclairage discret
+          sur une décision stratégique, ce format permet de sortir de la solitude du décideur
+          sans s'engager dans une mission de conseil formelle.
+        </p>
+        <p>
+          Parmi les interlocuteurs avec lesquels Yves Soulabail a travaillé directement
+          ou animé des mises en relation : <strong>Édouard Leclerc</strong>,
+          <strong>Michel-Édouard Leclerc</strong> (Mouvement E.Leclerc), <strong>Georges Plassat</strong>
+          (Pdg du Groupe Carrefour), <strong>Dominique Schelcher</strong> (Système U),
+          <strong>Enrique Martinez</strong> (Fnac Darty), <strong>Michel Bario</strong> (Lidl France),
+          <strong>Jean-Michel Bellaïche</strong> (Printemps), <strong>Frédéric Duval</strong>
+          (Amazon France), <strong>David Dayan</strong>.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Format</strong>Rencontres restreintes, déjeuners, entretiens préparés</div>
+        <div class="exp-deliverables__item"><strong>Cible</strong>CEO, Pdg, fondateurs, directeurs commerciaux</div>
+        <div class="exp-deliverables__item"><strong>Confidentialité</strong>Stricte — aucun nom cité hors accord</div>
+        <div class="exp-deliverables__item"><strong>Tarification</strong>Sur devis, en fonction du périmètre</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 Soulabail Conseil -->
+  <div class="exp-block reveal" id="expert">
+    <div>
+      <div class="exp-block__num">05</div>
+      <span class="exp-block__kicker">Cabinet</span>
+      <div class="exp-block__since">Depuis mars 2004 — 22 ans</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Soulabail Conseil — Consultant en développement commercial.</h2>
+      <div class="exp-block__body">
+        <p>
+          <strong>Soulabail Conseil</strong> est le cabinet d'expertise qu'Yves Soulabail anime
+          depuis 2004 — soit vingt-deux années de missions opérationnelles auprès des fédérations
+          professionnelles, des commerçants indépendants et des dirigeants d'enseignes.
+        </p>
+        <p>
+          Le périmètre des interventions couvre l'ensemble du <strong>plan de commerce</strong> :
+          merchandising, aménagement de point de vente, stratégie prix, contrôle de la rentabilité,
+          méthode d'achat et de référencement, conduite du changement en magasin.
+        </p>
+        <p>
+          Le travail se fait <strong>en France et à l'étranger</strong>, sur dossier individuel
+          (un commerçant, une enseigne) ou collectif (fédération, regroupement, syndicat
+          professionnel) — toujours dans une logique d'autonomisation finale du client.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Domaines</strong>Merchandising, prix, achat, rentabilité, agencement</div>
+        <div class="exp-deliverables__item"><strong>Clients</strong>Fédérations, commerçants, enseignes, dirigeants</div>
+        <div class="exp-deliverables__item"><strong>Géographie</strong>France &amp; international, sur dossier</div>
+        <div class="exp-deliverables__item"><strong>Engagement</strong>Mission cadrée, livrables datés, suivi</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 06 Le Loup Hurlant -->
+  <div class="exp-block reveal" id="editeur">
+    <div>
+      <div class="exp-block__num">06</div>
+      <span class="exp-block__kicker">Édition indépendante</span>
+      <div class="exp-block__since">Depuis septembre 2009 — 17 ans</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Le Loup Hurlant Éditions — Éditeur indépendant.</h2>
+      <div class="exp-block__body">
+        <p>
+          <strong>Le Loup Hurlant Éditions</strong> est la maison d'édition indépendante créée en
+          2009 par Yves Soulabail. Sa ligne : des ouvrages d'<strong>histoire du commerce et de
+          développement commercial</strong>, écrits avec la rigueur d'un chercheur et la lisibilité
+          d'un journaliste de gestion.
+        </p>
+        <p>
+          Le catalogue s'est ouvert avec <em>Carrefour — Un combat pour la liberté</em>,
+          enquête de référence sur le groupe de Sainte-Geneviève-des-Bois jusqu'à sa cotation
+          au CAC 40. <strong>Trois autres titres</strong> sont en préparation, autour de la
+          figure d'<strong>Édouard Leclerc</strong> et du fondateur américain du libre-service moderne
+          <strong>Bernardo Trujillo</strong>.
+        </p>
+        <p>
+          La maison d'édition assume une <strong>indépendance éditoriale totale</strong> : pas de
+          financement publicitaire, pas de placement institutionnel, pas de complaisance vis-à-vis
+          des maisons traitées. Les ouvrages se diffusent par les libraires spécialisés et
+          quelques grandes enseignes sélectionnées.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Premier titre</strong><em>Carrefour — Un combat pour la liberté</em></div>
+        <div class="exp-deliverables__item"><strong>En préparation</strong>Trois ouvrages — Édouard Leclerc, B. Trujillo</div>
+        <div class="exp-deliverables__item"><strong>Distribution</strong>Libraires spécialisés, sélection grandes enseignes</div>
+        <div class="exp-deliverables__item"><strong>Soumission manuscrits</strong>Sur dossier — voir contact</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 07 Documentaire -->
+  <div class="exp-block reveal" id="documentaire">
+    <div>
+      <div class="exp-block__num">07</div>
+      <span class="exp-block__kicker">France 5 · 2015</span>
+      <div class="exp-block__since">Conseil scientifique — production</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Conseiller historique — documentaire <em>L'hyper duel</em>, France 5.</h2>
+      <div class="exp-block__body">
+        <p>
+          Diffusé sur <strong>France 5 en 2015</strong>, le documentaire <em>L'hyper duel</em>
+          retrace la guerre que se sont livrée pendant un demi-siècle <strong>Carrefour</strong>
+          et <strong>E.Leclerc</strong> — deux modèles français de grande distribution, deux
+          philosophies du commerce, deux conceptions du rapport au consommateur.
+        </p>
+        <p>
+          Yves Soulabail a assuré le <strong>conseil scientifique</strong> du film : sélection
+          des archives, validation des récits historiques, mise en relation avec les acteurs-clé,
+          relecture des commentaires. Une collaboration qui a directement prolongé l'enquête
+          menée pour son livre <em>Carrefour — Un combat pour la liberté</em>.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Diffusion</strong>France 5 · 2015</div>
+        <div class="exp-deliverables__item"><strong>Mission</strong>Conseil scientifique, archives, entretiens</div>
+        <div class="exp-deliverables__item"><strong>Format</strong>Documentaire 52 minutes</div>
+        <div class="exp-deliverables__item"><strong>Suite</strong>Projets en cours — sur demande</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 08 Mission Carrefour -->
+  <div class="exp-block reveal" id="carrefour-mission">
+    <div>
+      <div class="exp-block__num">08</div>
+      <span class="exp-block__kicker">Mission Carrefour</span>
+      <div class="exp-block__since">2013-2014</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Mission auprès de Georges Plassat, Pdg du Groupe Carrefour.</h2>
+      <div class="exp-block__body">
+        <p>
+          En 2013-2014, Yves Soulabail conduit une mission interne d'envergure auprès de
+          <strong>Georges Plassat, Pdg du Groupe Carrefour</strong>. L'objet : la rédaction du
+          document <em>« Les Politiques »</em>, remis aux <strong>360 000 salariés</strong> du
+          groupe à travers le monde.
+        </p>
+        <p>
+          <em>« Les Politiques »</em> est un document fondateur, qui formule pour la première fois
+          de manière unifiée <strong>l'esprit du Groupe Carrefour</strong> — sa raison d'être, ses
+          principes d'action, son rapport au commerçant et au client. Le travail a été mené en
+          collaboration avec un <strong>administrateur du Groupe</strong> et le
+          <strong>secrétaire général</strong>.
+        </p>
+        <p>
+          Une mission qui combine analyse historique (l'héritage des fondateurs Defforey et Fournier),
+          analyse stratégique (le Carrefour de Plassat face à E.Leclerc et au discount allemand)
+          et écriture éditoriale lisible par un caissier de Bessancourt comme par un cadre du Boétie.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Commanditaire</strong>Georges Plassat, Pdg du Groupe Carrefour</div>
+        <div class="exp-deliverables__item"><strong>Livrable</strong><em>Les Politiques</em> · 360 000 salariés</div>
+        <div class="exp-deliverables__item"><strong>Période</strong>2013-2014</div>
+        <div class="exp-deliverables__item"><strong>Confidentialité</strong>Document interne — informations publiques mention</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 09 Mission Casino -->
+  <div class="exp-block reveal" id="casino-mission" style="border-bottom:none;">
+    <div>
+      <div class="exp-block__num">09</div>
+      <span class="exp-block__kicker">Mission Casino — Polynésie</span>
+      <div class="exp-block__since">2015-2016</div>
+    </div>
+    <div>
+      <h2 class="exp-block__title">Mise en relation de dirigeants — Sun Pacific Investment, Polynésie française.</h2>
+      <div class="exp-block__body">
+        <p>
+          En 2015-2016, mission de mise en relation de dirigeants pour
+          <strong>Sun Pacific Investment</strong>, opérateur historique de la grande distribution
+          en <strong>Polynésie française</strong> et master franchisé de l'enseigne Casino sur le
+          territoire.
+        </p>
+        <p>
+          Le périmètre du dispositif Sun Pacific recouvre alors <strong>un hypermarché, deux
+          supermarchés et 40 franchisés</strong> sous enseigne Casino. La mission consistait à
+          accompagner la direction (présidée par <strong>Franck Falletta</strong>) sur ses
+          interlocuteurs métropolitains et sur la cohérence stratégique du dispositif au regard
+          de l'évolution du Groupe Casino.
+        </p>
+      </div>
+      <div class="exp-deliverables">
+        <div class="exp-deliverables__item"><strong>Client</strong>Sun Pacific Investment · Franck Falletta, Pdg</div>
+        <div class="exp-deliverables__item"><strong>Périmètre</strong>1 hypermarché · 2 supermarchés · 40 franchisés</div>
+        <div class="exp-deliverables__item"><strong>Géographie</strong>Polynésie française</div>
+        <div class="exp-deliverables__item"><strong>Période</strong>2015-2016</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta-band">
+  <div class="col cta-band__inner">
+    <div class="cta-band__text">
+      <span class="eyebrow">Saisir un format</span>
+      <h2 style="margin:16px 0;">Quelle expertise<br/>vous concerne&nbsp;?</h2>
+      <p class="lede">Précisez le format envisagé dans votre demande de contact — nous reviendrons vers vous sous 48&nbsp;heures avec un cadre de discussion adapté.</p>
+    </div>
+    <div class="cta-band__actions">
+      <a href="contact.html" class="btn" data-magnetic>Démarrer une conversation <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="col">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="brand footer__brand"><span class="brand__mark">Y</span><span class="brand__name">Yves Soulabail</span></a>
+        <p class="footer__tag">Docteur en sciences de gestion. Professeur-chercheur à l'ISTEC Business School Paris. Secrétaire général de rédaction de La Revue des Sciences de Gestion.</p>
+        <p style="font-size:0.86rem; color:var(--ink-soft);">ISTEC — 128 quai de Jemmapes<br/>75010 Paris — France</p>
+      </div>
+      <div class="footer__col"><div class="footer__col-title">Navigation</div><ul><li><a href="a-propos.html">Parcours</a></li><li><a href="expertise.html">Expertise</a></li><li><a href="articles.html">Publications</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Activités</div><ul><li><a href="expertise.html#rsg">La Revue des Sciences de Gestion</a></li><li><a href="expertise.html#asc">Académie des Sciences Commerciales</a></li><li><a href="expertise.html#istec">ISTEC Paris</a></li><li><a href="expertise.html#editeur">Le Loup Hurlant Éditions</a></li></ul></div>
+      <div class="footer__col"><div class="footer__col-title">Contact direct</div><ul><li><a href="mailto:soulabail@orange.fr">soulabail@orange.fr</a></li><li><a href="tel:+33614251229">+33 6 14 25 12 29</a></li><li><a href="contact.html">Demande d'intervention</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© <span data-year>2026</span> Yves Soulabail · Tous droits réservés</span><div class="footer__socials"><a href="https://fr.linkedin.com/in/yvessoulabail" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M19 3H5C3.9 3 3 3.9 3 5v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM8.5 18H6V10h2.5v8zM7.25 8.5C6.42 8.5 5.75 7.83 5.75 7s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM18 18h-2.5v-4.5c0-1.1-.9-2-2-2s-2 .9-2 2V18H9V10h2.5v1.25c.69-.69 1.66-1.25 2.75-1.25 2.07 0 3.75 1.68 3.75 3.75V18z"/></svg></a></div></div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
